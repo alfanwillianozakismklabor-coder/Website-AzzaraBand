@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Azzara Band Offical - Website</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">AZZARA BAND</div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#music">Musik</a></li>
+            <li><a href="#members">Anggota</a></li>
+            <li><a href="#contact">Kontak</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="hero">
+        <h1>MUSIK ADALAH JIWA</h1>   
+        <p>Album Baru "Asal Kau Bahagia" Sudah Rilis Sekarang</p>
+        <br>
+        <a href="#music" class="btn">DENGAR SEKARANG</a>
+    </section>
+
+    <section id="music">
+        <h2 class="section-title">Single Terbaru</h2>
+        <div class="music-player">
+            <div class="track-info">
+                <h3>Judul Lagu: Asal Kau Bahagia</h3>
+                <p>Album: Azzara Band (COVER) (2025)</p>
+            </div>
+            <audio controls>
+                <source src="sound/Asal Kau Bahagia COVER.mpeg" type="audio/mpeg">
+                Browser Anda tidak mendukung elemen audio.
+            </audio>
+            <p class="note">*Contoh audio menggunakan sample gratis.</p>
+        </div>
+    </section>
+
+   <section id="members">
+        <h2 class="section-title">Personil Kami</h2>
+        <div class="members-grid">
+            <div class="member-card">
+                <img src="img/kiwong.jpg.jpeg" alt="Vokalis">
+                <div class="member-info">
+                    <h3>Kiwong Arya</h3>
+                    <p class="role">VOKALIS UTAMA</p>
+                </div>
+            </div>
+            <div class="member-card">
+                <img src="img/alief.jpg.jpeg" alt="Gitaris">
+                <div class="member-info">
+                    <h3>Alief Syauqi</h3>
+                    <p class="role">MELODY</p>
+                </div>
+            </div>
+            <div class="member-card">
+                <img src="img/alfan.jpg.jpeg" alt="Gitaris">
+                <div class="member-info">
+                    <h3>Alfan Williano</h3>
+                    <p class="role">RHYTHM GUITAR</p>
+                </div>
+            </div>
+            <div class="member-card">
+                <img src="img/wanda.jpg.jpeg" alt="Bassis">
+                <div class="member-info">
+                    <h3>Wanda</h3>
+                    <p class="role">BASSIST</p>
+                </div>
+            </div>
+            <div class="member-card">
+                <img src="img/wandi.jpg.jpeg" alt="Drummer">
+                <div class="member-info">
+                    <h3>Wandi</h3>
+                    <p class="role">DRUMMER</p>
+                </div>
+            </div>
+        </div>
+    </section> 
+
+    <section id="contact">
+        <h2 class="section-title">Hubungi Kami</h2>
+        <div class="contact-container">
+            <div class="contact-form">
+                <h3>Kirim Pesan / Booking</h3>
+                <form id="bookingForm">
+                    <input type="text" placeholder="Nama Anda" required>
+                    <input type="email" placeholder="Email" required>
+                    <input type="text" placeholder="Subjek (Misal: Booking Manggung)" required>
+                    <textarea rows="5" placeholder="Pesan Anda" required></textarea>
+                    <button type="submit" class="btn">KIRIM PESAN</button>
+                </form>
+            </div>
+
+            <div class="social-links">
+                <h3>Ikuti Kami</h3>
+                <a href="https://spotify.com" target="_blank" class="social-btn">
+                    <i class="fab fa-spotify"></i> Dengar di Spotify
+                </a>
+                <a href="https://www.instagram.com/azzaraband_/" target="_blank" class="social-btn">
+                    <i class="fab fa-instagram"></i> Follow Instagram
+                </a>
+                <a href="http://www.youtube.com/@AzzaraBandOfficial" target="_blank" class="social-btn">
+                    <i class="fab fa-youtube"></i> Subscribe YouTube
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 Azzara Band.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
